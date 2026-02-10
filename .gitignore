@@ -1,0 +1,30 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+db.sqlite3
+*.log
+.DS_Store
+.idea/
+.vscode/
+staticfiles/
+media/
+
+# Python / venv
+env/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Django
+db.sqlite3
+*.log
+media/
+staticfiles/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
